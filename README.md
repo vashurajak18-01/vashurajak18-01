@@ -1,4 +1,4 @@
-# 💫  *****______Hello______***** 👋, ****_________I'm_________****  *****_____Vashu Rajak_____*****
+# 💫  *****______Hello______***** 👋, ****_________I'm_________****  *****____Vashu Rajak_____*****
 
 ## A passionate ***___Full Stack Developer___*** | ***___Python Developer___*** | ***__AI & ML Student__*** from **_Krishna Institute of Technology (KIOT)_**, ***__Kanpur Nagar.__***
 
