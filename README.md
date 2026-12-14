@@ -7,7 +7,7 @@
 - 🔭  **__I’m currently working on__**: **_Full Stack Web Development_** Projects <br>
 - 🌱 **__I’m__ currently learning**: **_Flask, MySQL, Git & GitHub, DSA_** <br>
 - 👯 **_I’m_ looking to collaborate on**: **_Python_** & **_Full Stack_ Projects_** <br>
-- 🤔 **__I’m_ looking for help with: __Open Source Contributions_** <br>
+- 🤔 **__I’m__ looking for help with: __Open Source Contributions_** <br>
 - 💬 **__Ask me about__**: **_Python_**, **_Flask_**, **_HTML_**, **_CSS_**, **SQLite**, **Git** <br>
 - 📫 **__How to reach me__**: **_vashurajak660@gmail.com_** <br>
 - 😄 **__Pronouns__**: **__He/Him__** <br>
